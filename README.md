@@ -1,35 +1,45 @@
 # 💰 Personal Finance Dashboard
 
-A Streamlit-based Personal Finance Dashboard that helps users track income, expenses, savings, and financial goals.
+A modern personal finance dashboard built with Streamlit, Pandas and Plotly.
 
-## Features
+## 🚀 Features
 
 * Dynamic Expense Categories
 * Expense Distribution Donut Chart
 * Savings Health Analysis
 * Emergency Fund Calculator
-* Financial Goal Planner
-* Financial Insights Dashboard
+* Goal Planner
+* Financial Insights
+* Interactive Dashboard
 
-## Tech Stack
+## 🛠 Tech Stack
 
 * Python
 * Streamlit
 * Pandas
 * Plotly
 
-## Installation
+## 📦 Installation
 
 ```bash
 pip install streamlit pandas plotly
 ```
 
-## Run
+## ▶️ Run Locally
 
 ```bash
 streamlit run app.py
 ```
 
-## Author
+## 📊 Dashboard Capabilities
+
+* Track Monthly Income
+* Analyze Expenses
+* Visualize Spending Patterns
+* Calculate Savings Rate
+* Plan Financial Goals
+* Monitor Financial Health
+
+## 👨‍💻 Author
 
 Ayush Shinde
